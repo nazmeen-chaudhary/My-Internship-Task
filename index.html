@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Web Developer</title>
+  <meta name="description" content="Personal portfolio of Your Name, a web developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#home" class="logo">YN<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hello">Hi, I’m Your Name</p>
+          <h1>I design and build <span id="typed" class="typed">websites</span> people enjoy using.</h1>
+          <p class="lead">I’m a web developer who turns ideas into fast, clean and accessible sites. Take a look at what I’ve made.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View my work</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+          <div class="avatar">YN</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2>About me</h2>
+          <p>I’m a developer based in Your City. I started building websites because I liked seeing an idea turn into something people can click, scroll and use.</p>
+          <p>I care about simple layouts, readable text and code that is easy to maintain. When I’m not coding, I enjoy reading, photography and exploring new places.</p>
+          <a href="#" class="btn btn-ghost" download>Download résumé</a>
+        </div>
+        <ul class="facts">
+          <li><strong>3+</strong><span>Years of experience</span></li>
+          <li><strong>20+</strong><span>Projects completed</span></li>
+          <li><strong>10+</strong><span>Happy clients</span></li>
+          <li><strong>B.Tech</strong><span>Computer Engineering</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-tint">
+      <div class="container">
+        <h2>My skills</h2>
+        <p class="section-sub">Tools I use most often. The bar shows how comfortable I am with each.</p>
+        <div class="skills-grid">
+          <div class="skill" data-level="90"><div class="skill-top"><h3>HTML</h3><span>90%</span></div><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="85"><div class="skill-top"><h3>CSS</h3><span>85%</span></div><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="75"><div class="skill-top"><h3>JavaScript</h3><span>75%</span></div><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="65"><div class="skill-top"><h3>React</h3><span>65%</span></div><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="60"><div class="skill-top"><h3>Node.js</h3><span>60%</span></div><div class="bar"><i></i></div></div>
+          <div class="skill" data-level="80"><div class="skill-top"><h3>Git &amp; GitHub</h3><span>80%</span></div><div class="bar"><i></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>My projects</h2>
+        <p class="section-sub">A few things I’ve built. Replace these with your own work.</p>
+        <div class="projects-grid">
+          <article class="project">
+            <div class="thumb t1"><span>Shop</span></div>
+            <div class="project-body">
+              <h3>Online store</h3>
+              <p>A responsive shopping site with a product filter and a working cart.</p>
+              <p class="tags">HTML · CSS · JavaScript</p>
+              <a href="#" class="link">View project</a>
+            </div>
+          </article>
+          <article class="project">
+            <div class="thumb t2"><span>Tasks</span></div>
+            <div class="project-body">
+              <h3>Task manager</h3>
+              <p>Add, edit and finish tasks. Your list is saved in the browser.</p>
+              <p class="tags">React · LocalStorage</p>
+              <a href="#" class="link">View project</a>
+            </div>
+          </article>
+          <article class="project">
+            <div class="thumb t3"><span>Weather</span></div>
+            <div class="project-body">
+              <h3>Weather app</h3>
+              <p>Search any city and see the current weather and a 5-day forecast.</p>
+              <p class="tags">JavaScript · REST API</p>
+              <a href="#" class="link">View project</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-dark">
+      <div class="container contact-grid">
+        <div>
+          <h2>Let’s work together</h2>
+          <p>Have a project in mind or just want to say hello? Send a message and I’ll reply within a day or two.</p>
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
+            <li>Phone: <a href="tel:+910000000000">+91 00000 00000</a></li>
+            <li>Location: Your City, India</li>
+          </ul>
+        </div>
+        <form id="contactForm" class="form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+          <small class="error" data-for="name"></small>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <small class="error" data-for="email"></small>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          <small class="error" data-for="message"></small>
+
+          <button type="submit" class="btn btn-accent">Send message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
